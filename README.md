@@ -541,6 +541,9 @@ Es fehlt eine wichtige App? Kein Problem: [Hier sind die Kriterien und Mitmachhi
 * Ampel-Pilot - Erkennen von Fußgänger-Ampelphasen  
   Download: [Google Play](https://play.google.com/store/apps/details?id=org.tensorflow.ampelpilot)  
   Lizenz: Kostenlos.
+* Ariadne GPS - Sprechende Karte für Blinde: mit dem Finger erkunden und wissen, wo du bist.  
+  Download: [Google Play](https://play.google.com/store/apps/details?id=eu.ariadnegps.android)  
+  Lizenz: Kostenpflichtig.
 * DB Navigator  
   Download: [Google Play](https://play.google.com/store/apps/details?id=de.hafas.android.db)  
   Lizenz: Kostenlos.
