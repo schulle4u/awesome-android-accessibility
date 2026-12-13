@@ -333,6 +333,9 @@ Es fehlt eine wichtige App? Kein Problem: [Hier sind die Kriterien und Mitmachhi
 * 1by1 - Audioplayer auf Verzeichnisebene  
   Download: [Entwickler-Website](https://mpesch3.de/1by1-android.html)  
   Lizenz: Kostenlos.
+* AMARadio - Schneller Open-Source-Internetradioplayer mit Android Auto und Offline-Datenbank.  
+  Download: [Google Play](https://play.google.com/store/apps/details?id=com.ounben.amaradio), [F-Droid](https://f-droid.org/de/packages/com.ounben.amaradio/) oder [GitHub](https://github.com/ounben/AMARadio)  
+  Lizenz: Kostenlos und Open Source.
 * AntennaPod - Podcasts verwalten und abspielen.  
   Download: [Google Play](https://play.google.com/store/apps/details?id=de.danoeh.antennapod) oder [F-Droid](https://f-droid.org/de/packages/de.danoeh.antennapod)  
   Lizenz: Kostenlos und Open Source.
