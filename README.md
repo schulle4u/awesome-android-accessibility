@@ -402,6 +402,9 @@ Es fehlt eine wichtige App? Kein Problem: [Hier sind die Kriterien und Mitmachhi
 * Kiwix - Offline-Leser für Wikipedia und weitere Webinhalte im [OpenZim-Format](https://wiki.openzim.org/wiki/OpenZIM)  
   Download: [Google Play](https://play.google.com/store/apps/details?id=org.kiwix.kiwixmobile) oder [Entwickler-Website](https://download.kiwix.org/release/kiwix-android/)  
   Lizenz: Kostenlos und Open Source.
+* Lector - eBooks und Dokumente (EPUB, PDF, FB2, TXT und OPDS-Kataloge) komplett offline mit lokalen Stimmen oder System-TTS vorlesen lassen.  
+  Download: [Google Play](https://play.google.com/store/apps/details?id=app.lectorreader.audiobook) oder [GitHub](https://github.com/fromych1/lector-app/releases/latest)  
+  Lizenz: Kostenlos, bietet In-App-Käufe an.
 * Legere Reader - eBooks lesen.  
   Download: [Google Play](https://play.google.com/store/apps/details?id=voicedream.reader)  
   Lizenz: Kostenpflichtig, bietet In-App-Käufe an.
