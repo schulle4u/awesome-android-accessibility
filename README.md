@@ -676,6 +676,9 @@ Es fehlt eine wichtige App? Kein Problem: [Hier sind die Kriterien und Mitmachhi
 * Tabletop tools - Werkzeuge für Spieltische (diverse Würfel, Rot13, Zahlenkonverter usw.)  
   Download: [F-Droid](https://f-droid.org/de/packages/com.github.muellerma.tabletoptools/)  
   Lizenz: Kostenlos und Open Source.
+* TableUp - Online-Plattform mit Karten- und Brettspielen, Quizzen und interaktiven Abenteuern.  
+  Download: [Entwickler-Website](https://gettableup.com/scarica/android)  
+  Lizenz: Kostenlos.
 
 ### Systemwerkzeuge
 
